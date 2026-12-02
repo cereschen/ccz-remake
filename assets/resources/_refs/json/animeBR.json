@@ -1,0 +1,4072 @@
+{
+  "anime0_0": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    }
+  ],
+  "anime0_2": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    }
+  ],
+  "anime0_3": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    }
+  ],
+  "anime1": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 2,
+        "idx": 4
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    }
+  ],
+  "anime2_0": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 2,
+        "idx": 1
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    }
+  ],
+  "anime2_2": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 2,
+        "idx": 0
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    }
+  ],
+  "anime2_3": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    }
+  ],
+  "anime3": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 2,
+        "idx": 3
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    }
+  ],
+  "anime4": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    }
+  ],
+  "anime5_0": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 0,
+        "idx": 4
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    }
+  ],
+  "anime5_2": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 0,
+        "idx": 0
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    }
+  ],
+  "anime5_3": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    }
+  ],
+  "anime6_0": [
+    {
+      "frame": 6,
+      "sprite": {
+        "t": 0,
+        "idx": 4
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 6
+      },
+      "events": {
+        "1": [
+          7
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      }
+    }
+  ],
+  "anime6_2": [
+    {
+      "frame": 6,
+      "sprite": {
+        "t": 0,
+        "idx": 0
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 2
+      },
+      "events": {
+        "1": [
+          7
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      }
+    }
+  ],
+  "anime6_3": [
+    {
+      "frame": 6,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      },
+      "events": {
+        "1": [
+          7
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    }
+  ],
+  "anime7_0": [
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 6
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      },
+      "events": {
+        "1": [
+          7
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 6
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      },
+      "events": {
+        "1": [
+          7
+        ]
+      }
+    }
+  ],
+  "anime7_2": [
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 0
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      },
+      "events": {
+        "1": [
+          7
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 0
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      },
+      "events": {
+        "1": [
+          7
+        ]
+      }
+    }
+  ],
+  "anime7_3": [
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      },
+      "events": {
+        "1": [
+          7
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      },
+      "events": {
+        "1": [
+          7
+        ]
+      }
+    }
+  ],
+  "anime8": [
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      },
+      "events": {
+        "1": [
+          6
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      },
+      "props": {
+        "scaleX": [
+          1
+        ]
+      },
+      "events": {
+        "1": [
+          6
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      },
+      "events": {
+        "1": [
+          6
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      },
+      "events": {
+        "1": [
+          6
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    }
+  ],
+  "anime9": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 10
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 10
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 10
+      }
+    }
+  ],
+  "anime10": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 2,
+        "idx": 3
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    }
+  ],
+  "anime11": [
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 1,
+        "idx": 6
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 1,
+        "idx": 7
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 1,
+        "idx": 6
+      },
+      "props": {
+        "scaleX": [
+          1
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 1,
+        "idx": 7
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 1,
+        "idx": 6
+      },
+      "props": {
+        "scaleX": [
+          1
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 2,
+        "idx": 4
+      },
+      "events": {
+        "1": [
+          11
+        ]
+      }
+    }
+  ],
+  "anime12": [
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 6
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 7
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    }
+  ],
+  "anime20_0": [
+    {
+      "frame": 5,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 5,
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    }
+  ],
+  "anime20_2": [
+    {
+      "frame": 5,
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      }
+    },
+    {
+      "frame": 5,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    }
+  ],
+  "anime20_3": [
+    {
+      "frame": 5,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 5,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    }
+  ],
+  "anime21_0": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 0,
+        "idx": 4
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            -8,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "events": {
+        "1": [
+          33
+        ],
+        "2": [
+          101
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          2
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          3
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          4
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          5
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          6
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          7
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          8
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          9
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 2
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 5
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 6
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      }
+    }
+  ],
+  "anime21_2": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 0,
+        "idx": 0
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            8,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "events": {
+        "1": [
+          33
+        ],
+        "2": [
+          101
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          2
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          3
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          4
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          5
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          6
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          7
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          8
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          9
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 2
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 1
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 2
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      }
+    }
+  ],
+  "anime21_3": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "props": {
+        "position": [
+          [
+            8,
+            0,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "events": {
+        "1": [
+          33
+        ],
+        "2": [
+          101
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          2
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          3
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          4
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          5
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          6
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          7
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          8
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          9
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 2
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    }
+  ],
+  "anime22_0": [
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 7
+      }
+    }
+  ],
+  "anime22_2": [
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 6
+      }
+    }
+  ],
+  "anime22_3": [
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      }
+    }
+  ],
+  "anime23": [
+    {
+      "frame": 5,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      },
+      "props": {
+        "opacity": [
+          255
+        ]
+      },
+      "events": {
+        "1": [
+          16
+        ]
+      }
+    },
+    {
+      "frame": 5,
+      "props": {
+        "opacity": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 5,
+      "props": {
+        "opacity": [
+          255
+        ]
+      }
+    },
+    {
+      "frame": 5,
+      "props": {
+        "opacity": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 5,
+      "props": {
+        "opacity": [
+          255
+        ]
+      }
+    },
+    {
+      "frame": 5,
+      "props": {
+        "opacity": [
+          0
+        ]
+      }
+    }
+  ],
+  "anime24": [
+    {
+      "frame": 6,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      },
+      "props": {
+        "opacity": [
+          255
+        ]
+      },
+      "events": {
+        "1": [
+          16
+        ]
+      }
+    },
+    {
+      "frame": 6,
+      "props": {
+        "opacity": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 6,
+      "props": {
+        "opacity": [
+          255
+        ]
+      }
+    },
+    {
+      "frame": 6,
+      "props": {
+        "opacity": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 6,
+      "props": {
+        "opacity": [
+          255
+        ]
+      }
+    },
+    {
+      "frame": 6,
+      "props": {
+        "opacity": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 6,
+      "props": {
+        "opacity": [
+          255
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "props": {
+        "opacity": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "props": {
+        "opacity": [
+          255
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "props": {
+        "opacity": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "props": {
+        "opacity": [
+          255
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "props": {
+        "opacity": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "props": {
+        "opacity": [
+          255
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "props": {
+        "opacity": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "props": {
+        "opacity": [
+          255
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "props": {
+        "opacity": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "props": {
+        "opacity": [
+          255
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "props": {
+        "opacity": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 4,
+      "props": {
+        "opacity": [
+          255
+        ]
+      },
+      "events": {
+        "1": [
+          22
+        ],
+        "2": [
+          101
+        ]
+      }
+    },
+    {
+      "frame": 4,
+      "events": {
+        "2": [
+          3
+        ]
+      }
+    },
+    {
+      "frame": 4,
+      "events": {
+        "2": [
+          5
+        ]
+      }
+    },
+    {
+      "frame": 4,
+      "events": {
+        "2": [
+          7
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "frame": 4,
+      "props": {
+        "opacity": [
+          200
+        ]
+      }
+    },
+    {
+      "frame": 4,
+      "props": {
+        "opacity": [
+          150
+        ]
+      }
+    },
+    {
+      "frame": 4,
+      "props": {
+        "opacity": [
+          100
+        ]
+      }
+    },
+    {
+      "frame": 4,
+      "props": {
+        "opacity": [
+          50
+        ]
+      }
+    },
+    {
+      "frame": 4,
+      "props": {
+        "opacity": [
+          0
+        ]
+      }
+    }
+  ],
+  "anime25_0": [
+    {
+      "frame": 9,
+      "sprite": {
+        "t": 0,
+        "idx": 4
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            -8,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 5
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 6
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      }
+    }
+  ],
+  "anime25_2": [
+    {
+      "frame": 9,
+      "sprite": {
+        "t": 0,
+        "idx": 0
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            8,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 1
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 2
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      }
+    }
+  ],
+  "anime25_3": [
+    {
+      "frame": 9,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "props": {
+        "position": [
+          [
+            8,
+            0,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    }
+  ],
+  "anime26_0": [
+    {
+      "frame": 7,
+      "sprite": {
+        "t": 2,
+        "idx": 1
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            -8,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "anime26_2": [
+    {
+      "frame": 7,
+      "sprite": {
+        "t": 2,
+        "idx": 0
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            8,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "anime26_3": [
+    {
+      "frame": 7,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "props": {
+        "position": [
+          [
+            8,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "anime27": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 2,
+        "idx": 3
+      },
+      "events": {
+        "2": [
+          110
+        ]
+      }
+    },
+    {
+      "frame": 4,
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    }
+  ],
+  "anime28": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 2,
+        "idx": 0
+      },
+      "events": {
+        "1": [
+          6
+        ]
+      }
+    }
+  ],
+  "anime29": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      }
+    }
+  ],
+  "anime30": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 0
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 0
+      }
+    }
+  ],
+  "anime31_0": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 0,
+        "idx": 4
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "events": {
+        "1": [
+          33
+        ],
+        "2": [
+          101
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          2
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          3
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          4
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          5
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          6
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          7
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          8
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          9
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    }
+  ],
+  "anime31_2": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 0,
+        "idx": 0
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "events": {
+        "1": [
+          33
+        ],
+        "2": [
+          101
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          2
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          3
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          4
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          5
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          6
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          7
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          8
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          9
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    }
+  ],
+  "anime31_3": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "events": {
+        "1": [
+          33
+        ],
+        "2": [
+          101
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          2
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          3
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          4
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          5
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          6
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          7
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          8
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          9
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    }
+  ],
+  "anime32_0": [
+    {
+      "frame": 7,
+      "sprite": {
+        "t": 2,
+        "idx": 3
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            -8,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "2": [
+          110
+        ]
+      }
+    },
+    {
+      "frame": 7,
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    }
+  ],
+  "anime32_2": [
+    {
+      "frame": 7,
+      "sprite": {
+        "t": 2,
+        "idx": 3
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            8,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "2": [
+          110
+        ]
+      }
+    },
+    {
+      "frame": 7,
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    }
+  ],
+  "anime32_3": [
+    {
+      "frame": 7,
+      "sprite": {
+        "t": 2,
+        "idx": 3
+      },
+      "props": {
+        "position": [
+          [
+            8,
+            0,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "2": [
+          110
+        ]
+      }
+    },
+    {
+      "frame": 7,
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    }
+  ],
+  "anime33_0": [
+    {
+      "frame": 7,
+      "sprite": {
+        "t": 2,
+        "idx": 1
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            -8,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    },
+    {
+      "frame": 7,
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 7,
+      "props": {
+        "position": [
+          [
+            0,
+            -8,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    },
+    {
+      "frame": 7,
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "anime33_2": [
+    {
+      "frame": 7,
+      "sprite": {
+        "t": 2,
+        "idx": 0
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            8,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    },
+    {
+      "frame": 7,
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 7,
+      "props": {
+        "position": [
+          [
+            0,
+            8,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    },
+    {
+      "frame": 7,
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "anime33_3": [
+    {
+      "frame": 7,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "props": {
+        "position": [
+          [
+            8,
+            0,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    },
+    {
+      "frame": 7,
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 7,
+      "props": {
+        "position": [
+          [
+            8,
+            0,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    },
+    {
+      "frame": 7,
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "anime34": [
+    {
+      "frame:": 2,
+      "sprite": {
+        "t": 2,
+        "idx": 4
+      },
+      "events": {
+        "2": [
+          101
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          2
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          3
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          4
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          5
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          6
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          7
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          8
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          9
+        ]
+      }
+    },
+    {
+      "frame:": 8,
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    }
+  ],
+  "anime35": [
+    {
+      "frame:": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 4
+      },
+      "events": {
+        "2": [
+          110
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          9
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          8
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          7
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          6
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          5
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          4
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          3
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          2
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          1
+        ]
+      }
+    },
+    {
+      "frame:": 2,
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    }
+  ],
+  "anime36_0": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      },
+      "props": {
+        "color": [
+          49152
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      },
+      "props": {
+        "color": [
+          16777215
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    }
+  ],
+  "anime36_2": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      },
+      "props": {
+        "color": [
+          49152
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      },
+      "props": {
+        "color": [
+          16777215
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    }
+  ],
+  "anime36_3": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      },
+      "props": {
+        "color": [
+          49152
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      },
+      "props": {
+        "color": [
+          16777215
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    }
+  ],
+  "anime37_0": [
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    }
+  ],
+  "anime37_2": [
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    }
+  ],
+  "anime37_3": [
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    }
+  ],
+  "anime38_0": [
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      },
+      "props": {
+        "color": [
+          49152
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      },
+      "props": {
+        "color": [
+          16777215
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    }
+  ],
+  "anime38_2": [
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      },
+      "props": {
+        "color": [
+          49152
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      },
+      "props": {
+        "color": [
+          16777215
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    }
+  ],
+  "anime38_3": [
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      },
+      "props": {
+        "color": [
+          49152
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      },
+      "props": {
+        "color": [
+          16777215
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    }
+  ],
+  "anime39_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 7
+      },
+      "props": {
+        "color": [
+          8355711
+        ]
+      }
+    }
+  ],
+  "anime39_2": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 6
+      },
+      "props": {
+        "color": [
+          8355711
+        ]
+      }
+    }
+  ],
+  "anime39_3": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "props": {
+        "color": [
+          8355711
+        ]
+      }
+    }
+  ],
+  "anime40_0": [
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 7
+      },
+      "props": {
+        "color": [
+          8388479
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "props": {
+        "color": [
+          8355711
+        ]
+      }
+    }
+  ],
+  "anime40_2": [
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 6
+      },
+      "props": {
+        "color": [
+          8388479
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "props": {
+        "color": [
+          8355711
+        ]
+      }
+    }
+  ],
+  "anime40_3": [
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "props": {
+        "color": [
+          8388479
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "props": {
+        "color": [
+          8355711
+        ]
+      }
+    }
+  ],
+  "anime41": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      },
+      "props": {
+        "color": [
+          49152
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 10
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      },
+      "props": {
+        "color": [
+          16777215
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 10
+      }
+    }
+  ],
+  "anime42": [
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 10
+      }
+    }
+  ],
+  "anime43": [
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      },
+      "props": {
+        "color": [
+          49152
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 10
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      },
+      "props": {
+        "color": [
+          16777215
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 1,
+        "idx": 10
+      }
+    }
+  ],
+  "anime44": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      },
+      "props": {
+        "color": [
+          8355711
+        ]
+      }
+    }
+  ],
+  "anime45": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      },
+      "props": {
+        "color": [
+          8355711
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "props": {
+        "color": [
+          8388479
+        ]
+      }
+    }
+  ],
+  "anime46": [
+    {
+      "frame": 32,
+      "sprite": {
+        "t": 1,
+        "idx": 6
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            -32,
+            0
+          ],
+          1
+        ]
+      },
+      "events": {
+        "1": [
+          42
+        ],
+        "3": [
+          1
+        ]
+      }
+    },
+    {
+      "frame": 0,
+      "sprite": {
+        "t": 1,
+        "idx": 6
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          42
+        ],
+        "3": [
+          0
+        ]
+      }
+    }
+  ],
+  "anime47": [
+    {
+      "frame": 32,
+      "sprite": {
+        "t": 2,
+        "idx": 0,
+        "fillType": 1,
+        "fillStart": 0,
+        "fillRange": 1
+      },
+      "events": {
+        "1": [
+          17
+        ],
+        "4": [
+          "filled"
+        ]
+      }
+    },
+    {
+      "frame": 0,
+      "sprite": {
+        "fillStart": 1,
+        "fillRange": 0
+      },
+      "events": {
+        "4": [
+          "simple"
+        ]
+      }
+    }
+  ],
+  "anime48_0": [
+    {
+      "frame": 18,
+      "sprite": {
+        "t": 0,
+        "idx": 4
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            -8,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 5
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 6
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      }
+    }
+  ],
+  "anime48_2": [
+    {
+      "frame": 18,
+      "sprite": {
+        "t": 0,
+        "idx": 0
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            8,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 1
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 2
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      }
+    }
+  ],
+  "anime48_3": [
+    {
+      "frame": 18,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "props": {
+        "position": [
+          [
+            8,
+            0,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    }
+  ],
+  "anime49_0": [
+    {
+      "frame": 18,
+      "sprite": {
+        "t": 0,
+        "idx": 4
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            -8,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "events": {
+        "1": [
+          33
+        ],
+        "2": [
+          101
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          2
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          3
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          4
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          5
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          6
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          7
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          8
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          9
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 2
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 5
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 6
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      }
+    }
+  ],
+  "anime49_2": [
+    {
+      "frame": 18,
+      "sprite": {
+        "t": 0,
+        "idx": 0
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            8,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "events": {
+        "1": [
+          33
+        ],
+        "2": [
+          101
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          2
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          3
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          4
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          5
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          6
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          7
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          8
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          9
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 2
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 1
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 2
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      }
+    }
+  ],
+  "anime49_3": [
+    {
+      "frame": 18,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "props": {
+        "position": [
+          [
+            8,
+            0,
+            0
+          ]
+        ]
+      },
+      "events": {
+        "1": [
+          "juqiwuqi"
+        ]
+      }
+    },
+    {
+      "events": {
+        "1": [
+          33
+        ],
+        "2": [
+          101
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          2
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          3
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          4
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          5
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          6
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          7
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          8
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          9
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 2
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 16,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    }
+  ]
+}

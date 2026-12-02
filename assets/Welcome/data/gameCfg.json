@@ -1,0 +1,30 @@
+{
+  "pdk": {
+    "src": "scene/PK/PDKScene/PDKScene",
+    "playback": "PK/PDKScene/PlayBackScenePDK",
+    "char_str": "PokerChat",
+    "wanfa": "res/PK/PDKScene/",
+    "PDKJDWF": {
+      "nick": "跑得快-经典玩法",
+      "vid": [
+        3021,
+        3022,
+        3023
+      ]
+    },
+    "PDKSWZWF": {
+      "nick": "跑得快-十五张玩法",
+      "vid": [
+        3031,
+        3032,
+        3033
+      ]
+    },
+    "PDKCGWF": {
+      "nick": "跑得快闯关",
+      "vid": [
+        3041
+      ]
+    }
+  }
+}

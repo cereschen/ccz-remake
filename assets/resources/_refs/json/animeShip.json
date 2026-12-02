@@ -1,0 +1,50 @@
+{
+  "anime_0": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      }
+    }
+  ],
+  "anime_2": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 0
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 1
+      }
+    }
+  ],
+  "anime_3": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 5
+      }
+    }
+  ]
+}

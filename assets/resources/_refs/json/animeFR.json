@@ -1,0 +1,2310 @@
+{
+  "anime0": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    }
+  ],
+  "anime1": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    }
+  ],
+  "anime2": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      },
+      "events": {
+        "1": [
+          "yidong"
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      },
+      "props": {
+        "position": [
+          [
+            -50,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    }
+  ],
+  "anime3": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      },
+      "events": {
+        "1": [
+          "yidong"
+        ]
+      }
+    },
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      },
+      "props": {
+        "position": [
+          [
+            -15,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    }
+  ],
+  "anime4": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      },
+      "events": {
+        "1": [
+          "yidong"
+        ]
+      }
+    },
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      },
+      "props": {
+        "position": [
+          [
+            15,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    }
+  ],
+  "anime5": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 2,
+        "idx": 4
+      }
+    }
+  ],
+  "anime6": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "events": {
+        "1": [
+          8
+        ]
+      }
+    }
+  ],
+  "anime7": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 2,
+        "idx": 3
+      }
+    }
+  ],
+  "anime8": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      }
+    }
+  ],
+  "anime9": [
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      },
+      "events": {
+        "1": [
+          7
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    }
+  ],
+  "anime10": [
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      },
+      "events": {
+        "1": [
+          7
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      },
+      "events": {
+        "1": [
+          7
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    }
+  ],
+  "anime11": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      }
+    }
+  ],
+  "anime12": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 10
+      }
+    },
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 10
+      }
+    },
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 1,
+        "idx": 10
+      }
+    }
+  ],
+  "anime13": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "props": {
+        "opacity": [
+          255,
+          1
+        ]
+      }
+    },
+    {
+      "frame": 0,
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "props": {
+        "opacity": [
+          0,
+          1
+        ]
+      }
+    }
+  ],
+  "anime14": [
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 0
+      },
+      "events": {
+        "1": [
+          319
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 0
+      },
+      "props": {
+        "scaleX": [
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 0
+      },
+      "props": {
+        "scaleX": [
+          1
+        ]
+      }
+    },
+    {
+      "frame": 32,
+      "sprite": {
+        "t": 2,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 0
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 0
+      },
+      "props": {
+        "scaleX": [
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 32,
+      "sprite": {
+        "t": 2,
+        "idx": 4
+      },
+      "props": {
+        "scaleX": [
+          1
+        ],
+        "position": [
+          [
+            -40,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 0
+      },
+      "props": {
+        "position": [
+          [
+            -40,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 0
+      },
+      "props": {
+        "scaleX": [
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 32,
+      "sprite": {
+        "t": 2,
+        "idx": 0
+      },
+      "props": {
+        "scaleX": [
+          1
+        ],
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 32,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      },
+      "props": {
+        "position": [
+          [
+            40,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 32,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      },
+      "props": {
+        "position": [
+          [
+            40,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      },
+      "props": {
+        "position": [
+          [
+            20,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 32,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      },
+      "props": {
+        "position": [
+          [
+            20,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      },
+      "props": {
+        "scaleX": [
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      },
+      "props": {
+        "scaleX": [
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      },
+      "props": {
+        "scaleX": [
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      }
+    },
+    {
+      "frame": 32,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ],
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      },
+      "props": {
+        "scaleX": [
+          1
+        ],
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      },
+      "props": {
+        "scaleX": [
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      },
+      "props": {
+        "scaleX": [
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      },
+      "props": {
+        "scaleX": [
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      },
+      "props": {
+        "scaleX": [
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      },
+      "props": {
+        "scaleX": [
+          1
+        ]
+      }
+    },
+    {
+      "frame": 8,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      },
+      "props": {
+        "position": [
+          [
+            20,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    }
+  ],
+  "anime15": [
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      },
+      "props": {
+        "scaleX": [
+          -1
+        ]
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 10,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    }
+  ],
+  "anime16": [
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      },
+      "props": {
+        "position": [
+          [
+            -15,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    }
+  ],
+  "anime17": [
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      },
+      "props": {
+        "position": [
+          [
+            -115,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    }
+  ],
+  "anime18": [
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      },
+      "props": {
+        "position": [
+          [
+            -15,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      },
+      "props": {
+        "position": [
+          [
+            -115,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    }
+  ],
+  "anime19": [
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    }
+  ],
+  "anime20": [
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      },
+      "events": {
+        "2": [
+          110
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 0,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "props": {
+        "position": [
+          [
+            15,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    }
+  ],
+  "anime21": [
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 2,
+        "idx": 3
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      },
+      "events": {
+        "2": [
+          110
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 2,
+        "idx": 3
+      },
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 0,
+      "sprite": {
+        "t": 2,
+        "idx": 3
+      },
+      "props": {
+        "position": [
+          [
+            15,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    }
+  ],
+  "anime22": [
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      },
+      "events": {
+        "2": [
+          110
+        ]
+      }
+    },
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 0,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "props": {
+        "position": [
+          [
+            50,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    }
+  ],
+  "anime23": [
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "props": {
+        "opacity": 127,
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    },
+    {
+      "frame": 4,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "props": {
+        "opacity": 255,
+        "position": [
+          [
+            -100,
+            0,
+            0
+          ],
+          1
+        ],
+        "scaleX": [
+          -1
+        ]
+      }
+    }
+  ],
+  "anime24": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "events": {
+        "1": [
+          33
+        ],
+        "2": [
+          101
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          2
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          3
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          4
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          5
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          6
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          7
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          8
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          9
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          10
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      },
+      "events": {
+        "0": [
+          "hit"
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    }
+  ],
+  "anime25": [
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 2,
+        "idx": 3
+      },
+      "events": {
+        "2": [
+          110
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 2,
+        "idx": 3
+      },
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    }
+  ],
+  "anime26": [
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "events": {
+        "1": [
+          8
+        ],
+        "2": [
+          110
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 2,
+        "idx": 2
+      },
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    }
+  ],
+  "anime27": [
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      },
+      "props": {
+        "position": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      },
+      "events": {
+        "1": [
+          "yidong"
+        ]
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    },
+    {
+      "frame": 2,
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      },
+      "props": {
+        "position": [
+          [
+            50,
+            0,
+            0
+          ],
+          1
+        ]
+      }
+    }
+  ],
+  "anime28": [
+    {
+      "frame": 12,
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      },
+      "events": {
+        "1": [
+          38
+        ],
+        "2": [
+          201
+        ]
+      }
+    }
+  ],
+  "anime29": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          110
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          9
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          8
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          7
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          6
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          5
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          4
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          3
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          2
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          1
+        ]
+      }
+    },
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      },
+      "events": {
+        "2": [
+          0
+        ]
+      }
+    }
+  ]
+}

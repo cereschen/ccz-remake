@@ -1,0 +1,13 @@
+{
+  "ver": "1.1.3",
+  "uuid": "7d2e72f4-4bc4-5989-97d4-ecb5d6c33234",
+  "importer": "folder",
+  "isBundle": true,
+  "bundleName": "resources",
+  "priority": 8,
+  "compressionType": {},
+  "optimizeHotUpdate": {},
+  "inlineSpriteFrames": {},
+  "isRemoteBundle": {},
+  "subMetas": {}
+}

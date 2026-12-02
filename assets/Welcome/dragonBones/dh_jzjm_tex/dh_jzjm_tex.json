@@ -1,0 +1,246 @@
+{
+  "width": 512,
+  "imagePath": "dh_jzjm_tex.png",
+  "height": 1024,
+  "name": "dh_jzjm",
+  "SubTexture": [
+    {
+      "width": 209,
+      "y": 1,
+      "height": 208,
+      "name": "dh_jzjm/dh_jzjm_01",
+      "x": 1
+    },
+    {
+      "width": 67,
+      "y": 515,
+      "height": 67,
+      "name": "dh_jzjm/dh_jzjm_02",
+      "x": 1
+    },
+    {
+      "width": 41,
+      "y": 331,
+      "height": 108,
+      "name": "dh_jzjm/dh_jzjm_t_12",
+      "x": 419
+    },
+    {
+      "width": 70,
+      "y": 1,
+      "height": 108,
+      "name": "dh_jzjm/dh_jzjm_t_03",
+      "x": 426
+    },
+    {
+      "width": 6,
+      "y": 1,
+      "height": 104,
+      "name": "dh_jzjm/dh_jzjm_t_05",
+      "x": 498
+    },
+    {
+      "width": 66,
+      "y": 419,
+      "height": 108,
+      "name": "dh_jzjm/dh_jzjm_t_11",
+      "x": 162
+    },
+    {
+      "width": 91,
+      "y": 112,
+      "height": 108,
+      "name": "dh_jzjm/dh_jzjm_t_18",
+      "x": 319
+    },
+    {
+      "width": 41,
+      "y": 440,
+      "height": 107,
+      "name": "dh_jzjm/dh_jzjm_t_06",
+      "x": 374
+    },
+    {
+      "width": 43,
+      "y": 331,
+      "height": 108,
+      "name": "dh_jzjm/dh_jzjm_t_20",
+      "x": 329
+    },
+    {
+      "width": 40,
+      "y": 441,
+      "height": 107,
+      "name": "dh_jzjm/dh_jzjm_t_30",
+      "x": 417
+    },
+    {
+      "width": 41,
+      "y": 441,
+      "height": 81,
+      "name": "dh_jzjm/dh_jzjm_t_28",
+      "x": 459
+    },
+    {
+      "width": 90,
+      "y": 321,
+      "height": 81,
+      "name": "dh_jzjm/dh_jzjm_t_26",
+      "x": 95
+    },
+    {
+      "width": 6,
+      "y": 223,
+      "height": 104,
+      "name": "dh_jzjm/dh_jzjm_t_13",
+      "x": 296
+    },
+    {
+      "width": 67,
+      "y": 405,
+      "height": 108,
+      "name": "dh_jzjm/dh_jzjm_t_15",
+      "x": 1
+    },
+    {
+      "width": 105,
+      "y": 1,
+      "height": 109,
+      "name": "dh_jzjm/dh_jzjm_t_01",
+      "x": 319
+    },
+    {
+      "width": 105,
+      "y": 112,
+      "height": 109,
+      "name": "dh_jzjm/dh_jzjm_t_09",
+      "x": 212
+    },
+    {
+      "width": 70,
+      "y": 310,
+      "height": 107,
+      "name": "dh_jzjm/dh_jzjm_t_31",
+      "x": 189
+    },
+    {
+      "width": 43,
+      "y": 331,
+      "height": 107,
+      "name": "dh_jzjm/dh_jzjm_t_14",
+      "x": 374
+    },
+    {
+      "width": 6,
+      "y": 405,
+      "height": 79,
+      "name": "dh_jzjm/dh_jzjm_t_21",
+      "x": 70
+    },
+    {
+      "width": 90,
+      "y": 222,
+      "height": 107,
+      "name": "dh_jzjm/dh_jzjm_t_10",
+      "x": 319
+    },
+    {
+      "width": 40,
+      "y": 331,
+      "height": 108,
+      "name": "dh_jzjm/dh_jzjm_t_04",
+      "x": 462
+    },
+    {
+      "width": 67,
+      "y": 404,
+      "height": 108,
+      "name": "dh_jzjm/dh_jzjm_t_19",
+      "x": 93
+    },
+    {
+      "width": 92,
+      "y": 211,
+      "height": 108,
+      "name": "dh_jzjm/dh_jzjm_t_02",
+      "x": 95
+    },
+    {
+      "width": 92,
+      "y": 211,
+      "height": 109,
+      "name": "dh_jzjm/dh_jzjm_t_32",
+      "x": 1
+    },
+    {
+      "width": 69,
+      "y": 597,
+      "height": 81,
+      "name": "dh_jzjm/dh_jzjm_t_27",
+      "x": 1
+    },
+    {
+      "width": 105,
+      "y": 223,
+      "height": 85,
+      "name": "dh_jzjm/dh_jzjm_t_25",
+      "x": 189
+    },
+    {
+      "width": 90,
+      "y": 322,
+      "height": 81,
+      "name": "dh_jzjm/dh_jzjm_t_24",
+      "x": 1
+    },
+    {
+      "width": 41,
+      "y": 549,
+      "height": 81,
+      "name": "dh_jzjm/dh_jzjm_t_22",
+      "x": 459
+    },
+    {
+      "width": 105,
+      "y": 1,
+      "height": 109,
+      "name": "dh_jzjm/dh_jzjm_t_17",
+      "x": 212
+    },
+    {
+      "width": 69,
+      "y": 514,
+      "height": 81,
+      "name": "dh_jzjm/dh_jzjm_t_23",
+      "x": 70
+    },
+    {
+      "width": 66,
+      "y": 331,
+      "height": 108,
+      "name": "dh_jzjm/dh_jzjm_t_07",
+      "x": 261
+    },
+    {
+      "width": 91,
+      "y": 112,
+      "height": 107,
+      "name": "dh_jzjm/dh_jzjm_t_16",
+      "x": 412
+    },
+    {
+      "width": 6,
+      "y": 223,
+      "height": 104,
+      "name": "dh_jzjm/dh_jzjm_t_29",
+      "x": 304
+    },
+    {
+      "width": 90,
+      "y": 221,
+      "height": 108,
+      "name": "dh_jzjm/dh_jzjm_t_08",
+      "x": 412
+    }
+  ]
+}

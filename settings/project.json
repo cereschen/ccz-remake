@@ -1,0 +1,23 @@
+{
+  "group-list": [
+    "default"
+  ],
+  "collision-matrix": [
+    [
+      true
+    ]
+  ],
+  "start-scene": "a76e7cf6-de86-4fd8-8578-7fb8db420ded",
+  "design-resolution-width": 1280,
+  "design-resolution-height": 800,
+  "fit-width": false,
+  "fit-height": true,
+  "use-project-simulator-setting": true,
+  "simulator-orientation": true,
+  "use-customize-simulator": false,
+  "simulator-resolution": {
+    "width": 1280,
+    "height": 800
+  },
+  "clear-simulator-cache": true
+}

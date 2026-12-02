@@ -1,0 +1,191 @@
+[
+  {
+    "__type__": "cc.SceneAsset",
+    "_name": "Battle",
+    "asyncLoadAssets": null,
+    "scene": {
+      "__id__": 2
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "Canvas",
+    "_id": "a5esZu+45LA5mBpvttspPD",
+    "_children": [
+      {
+        "__id__": 3
+      }
+    ],
+    "_components": [
+      {
+        "__id__": 4
+      },
+      {
+        "__id__": 5
+      },
+      {
+        "__id__": 6
+      }
+    ],
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 1280,
+      "height": 800
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        640,
+        400,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "_parent": {
+      "__id__": 2
+    }
+  },
+  {
+    "__type__": "cc.Scene",
+    "_name": "New Node",
+    "_active": false,
+    "_children": [
+      {
+        "__id__": 1
+      }
+    ],
+    "_anchorPoint": {
+      "__type__": "cc.Vec2",
+      "x": 0,
+      "y": 0
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "Main Camera",
+    "_parent": {
+      "__id__": 1
+    },
+    "_components": [
+      {
+        "__id__": 7
+      }
+    ],
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 960,
+      "height": 640
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        0,
+        0,
+        267.60184976939155,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "cc.Canvas",
+    "node": {
+      "__id__": 1
+    },
+    "_designResolution": {
+      "__type__": "cc.Size",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "__type__": "cc.Widget",
+    "_alignFlags": 45,
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "63e75jUqDRES5N1c7LiALhH",
+    "node": {
+      "__id__": 1
+    },
+    "mask": [
+      {
+        "__uuid__": "b1c7d52b-9e84-4add-89a1-d176b98d44c8"
+      },
+      {
+        "__uuid__": "4084ab3d-1d0c-4832-ad85-d1542c0dd2aa"
+      },
+      {
+        "__uuid__": "afd57a04-30ab-4a27-82b5-3cea5c486d9b"
+      },
+      {
+        "__uuid__": "ce16e70c-83a2-43c3-a969-07526af6009e"
+      }
+    ],
+    "state_texture": [
+      {
+        "__uuid__": "5969c563-f42a-4ef9-b2a3-b48bcddb36ca"
+      },
+      {
+        "__uuid__": "b620d99d-09ae-4a24-a2dc-66f8ab4a429b"
+      },
+      {
+        "__uuid__": "076ed016-1904-44bc-86d7-dc4875191735"
+      },
+      {
+        "__uuid__": "08a935ed-3d4b-4154-8788-8fca69307c5f"
+      }
+    ],
+    "battleLayer": {
+      "__uuid__": "283e006e-73cd-47e7-b737-f0585ce52a99"
+    },
+    "battleInitLayer": {
+      "__uuid__": "290ea1c3-7891-4f6a-ace0-87bbaf5746d3"
+    },
+    "miniMapLayer": {
+      "__uuid__": "1e1e9ef6-9835-40c9-8076-26af80ae38a6"
+    },
+    "noticeInfoLayer": {
+      "__uuid__": "5ff1eb50-0459-4479-8e31-da83f8ab05ef"
+    }
+  },
+  {
+    "__type__": "cc.Camera",
+    "_clearFlags": 7,
+    "_depth": -1,
+    "node": {
+      "__id__": 3
+    }
+  }
+]

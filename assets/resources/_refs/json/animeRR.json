@@ -1,0 +1,386 @@
+{
+  "anime0_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 0
+      }
+    }
+  ],
+  "anime0_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 0
+      }
+    }
+  ],
+  "anime1_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 3
+      }
+    }
+  ],
+  "anime1_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 3
+      }
+    }
+  ],
+  "anime2_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 4
+      }
+    }
+  ],
+  "anime2_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 4
+      }
+    }
+  ],
+  "anime3_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 5
+      }
+    }
+  ],
+  "anime3_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 5
+      }
+    }
+  ],
+  "anime4_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 6
+      }
+    }
+  ],
+  "anime4_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 6
+      }
+    }
+  ],
+  "anime5_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 7
+      }
+    }
+  ],
+  "anime5_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 7
+      }
+    }
+  ],
+  "anime6_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 8
+      }
+    }
+  ],
+  "anime6_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 8
+      }
+    }
+  ],
+  "anime7_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 9
+      }
+    }
+  ],
+  "anime7_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 9
+      }
+    }
+  ],
+  "anime8_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 10
+      }
+    }
+  ],
+  "anime8_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 10
+      }
+    }
+  ],
+  "anime9_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 11
+      }
+    }
+  ],
+  "anime9_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 11
+      }
+    }
+  ],
+  "anime10_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 12
+      }
+    }
+  ],
+  "anime10_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 12
+      }
+    }
+  ],
+  "anime11_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 13
+      }
+    }
+  ],
+  "anime11_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 13
+      }
+    }
+  ],
+  "anime12_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 14
+      }
+    }
+  ],
+  "anime12_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 14
+      }
+    }
+  ],
+  "anime13_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 15
+      }
+    }
+  ],
+  "anime13_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 15
+      }
+    }
+  ],
+  "anime14_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 16
+      }
+    }
+  ],
+  "anime14_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 16
+      }
+    }
+  ],
+  "anime15_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 17
+      }
+    }
+  ],
+  "anime15_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 17
+      }
+    }
+  ],
+  "anime16_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 18
+      }
+    }
+  ],
+  "anime16_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 18
+      }
+    }
+  ],
+  "anime17_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 19
+      }
+    }
+  ],
+  "anime17_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 19
+      }
+    }
+  ],
+  "anime18_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    }
+  ],
+  "anime18_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 1
+      }
+    }
+  ],
+  "anime19_0": [
+    {
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      }
+    }
+  ],
+  "anime19_2": [
+    {
+      "sprite": {
+        "t": 0,
+        "idx": 2
+      }
+    }
+  ],
+  "anime20_0": [
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      }
+    }
+  ],
+  "anime20_2": [
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 2
+      }
+    }
+  ],
+  "anime21_0": [
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 1,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 1,
+        "idx": 2
+      }
+    }
+  ],
+  "anime21_2": [
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 1
+      }
+    },
+    {
+      "frame": 3,
+      "sprite": {
+        "t": 0,
+        "idx": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+[
+  {
+    "__type__": "cc.SceneAsset",
+    "_name": "Welcome",
+    "asyncLoadAssets": null,
+    "scene": {
+      "__id__": 2
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "Canvas",
+    "_id": "a5esZu+45LA5mBpvttspPD",
+    "_children": [
+      {
+        "__id__": 5
+      },
+      {
+        "__id__": 3
+      }
+    ],
+    "_components": [
+      {
+        "__id__": 6
+      },
+      {
+        "__id__": 7
+      },
+      {
+        "__id__": 8
+      }
+    ],
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 1280,
+      "height": 800
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        640,
+        400,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "_parent": {
+      "__id__": 2
+    }
+  },
+  {
+    "__type__": "cc.Scene",
+    "_name": "New Node",
+    "_children": [
+      {
+        "__id__": 4
+      },
+      {
+        "__id__": 1
+      }
+    ],
+    "_anchorPoint": {
+      "__type__": "cc.Vec2",
+      "x": 0,
+      "y": 0
+    },
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "Logo_1-1",
+    "_parent": {
+      "__id__": 1
+    },
+    "_components": [
+      {
+        "__id__": 9
+      },
+      {
+        "__id__": 10
+      }
+    ],
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "manager",
+    "_id": "18+JFtW81JhYZLXZOE7+9d",
+    "_parent": {
+      "__id__": 2
+    },
+    "_components": [
+      {
+        "__id__": 11
+      }
+    ],
+    "_trs": {
+      "__type__": "TypedArray",
+      "ctor": "Float64Array",
+      "array": [
+        640,
+        400,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "Main Camera",
+    "_parent": {
+      "__id__": 1
+    },
+    "_components": [
+      {
+        "__id__": 12
+      }
+    ],
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 960,
+      "height": 640
+    }
+  },
+  {
+    "__type__": "cc.Canvas",
+    "node": {
+      "__id__": 1
+    },
+    "_designResolution": {
+      "__type__": "cc.Size",
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "__type__": "cc.Widget",
+    "_alignFlags": 45,
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "07884xxtU5H2L/liQf2RmY4",
+    "node": {
+      "__id__": 1
+    }
+  },
+  {
+    "__type__": "cc.Sprite",
+    "_sizeMode": 0,
+    "node": {
+      "__id__": 3
+    },
+    "_materials": [
+      {
+        "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+      }
+    ],
+    "_spriteFrame": {
+      "__uuid__": "cd3ca5f5-26e9-4601-b50a-4725855457f6"
+    }
+  },
+  {
+    "__type__": "cc.Widget",
+    "_alignFlags": 45,
+    "_originalWidth": 991,
+    "_originalHeight": 475,
+    "node": {
+      "__id__": 3
+    }
+  },
+  {
+    "__type__": "9c03fKNQGRKP4c2C0ZJnDQN",
+    "node": {
+      "__id__": 4
+    },
+    "m_jsons": [
+      {
+        "__uuid__": "b436e3ae-512f-4485-bcde-bdfc4ce9a03e"
+      },
+      {
+        "__uuid__": "a14ca582-5e83-4d98-894f-a718716d0e9a"
+      },
+      {
+        "__uuid__": "987af57f-a800-4001-80cb-141e72db6a59"
+      },
+      {
+        "__uuid__": "16ef03b5-9881-4b49-9975-f69cce8d75b6"
+      }
+    ],
+    "m_layerPrefabs": [
+      {
+        "__uuid__": "75ac7d85-d3ea-4175-8c85-db0e80ad1f79"
+      },
+      {
+        "__uuid__": "463a7368-a34c-415f-ab03-c6a7d05a5359"
+      },
+      {
+        "__uuid__": "6376f150-c72d-448d-973c-052591f6df65"
+      },
+      {
+        "__uuid__": "ccc46068-b933-4755-85dd-7052cc836325"
+      }
+    ],
+    "m_imgs": [
+      {
+        "__uuid__": "9f58ea46-1133-41b8-98d7-024034328018"
+      },
+      {
+        "__uuid__": "b68f8dc6-705d-4bf8-9a91-84af7542f046"
+      },
+      {
+        "__uuid__": "551535b6-dae3-4f2c-b606-8bddb8239605"
+      },
+      {
+        "__uuid__": "c68ec2fb-3fc4-4e40-aba0-34bc7fc27d6f"
+      }
+    ],
+    "commonPyScript": {
+      "__uuid__": "e5fd034a-0afa-4a3f-8fbf-ec3544f78a23"
+    },
+    "clickEff": {
+      "__uuid__": "748f0af1-b013-4428-bb11-c7563236ab35"
+    },
+    "cancelEff": {
+      "__uuid__": "72aa9cf6-fc84-4bfe-852c-761a3375aa33"
+    }
+  },
+  {
+    "__type__": "cc.Camera",
+    "_clearFlags": 7,
+    "_depth": -1,
+    "node": {
+      "__id__": 5
+    }
+  }
+]

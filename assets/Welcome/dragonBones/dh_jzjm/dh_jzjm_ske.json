@@ -1,0 +1,1063 @@
+{
+  "frameRate": 24,
+  "name": "dh_jzjm",
+  "version": "5.5",
+  "compatibleVersion": "5.5",
+  "armature": [
+    {
+      "type": "Armature",
+      "frameRate": 24,
+      "name": "dh_jzjm",
+      "aabb": {
+        "x": -104.5,
+        "y": -104,
+        "width": 209,
+        "height": 229.7
+      },
+      "bone": [
+        {
+          "name": "root"
+        },
+        {
+          "length": 100,
+          "name": "dh_jzjm_01",
+          "parent": "root"
+        },
+        {
+          "name": "dh_jzjm_02",
+          "parent": "dh_jzjm_01",
+          "transform": {
+            "x": 0.0433,
+            "y": 92.9516,
+            "skX": -179.6877,
+            "skY": -179.6877
+          }
+        },
+        {
+          "name": "dh_jzjm_021",
+          "parent": "dh_jzjm_01",
+          "transform": {
+            "x": 0.0433,
+            "y": 92.9516,
+            "skX": -179.6877,
+            "skY": -179.6877
+          }
+        },
+        {
+          "name": "dh_jzjm_0211",
+          "parent": "dh_jzjm_01",
+          "transform": {
+            "x": 0.0433,
+            "y": 92.9516,
+            "skX": -179.6877,
+            "skY": -179.6877
+          }
+        },
+        {
+          "name": "dh_jzjm_02111",
+          "parent": "dh_jzjm_01",
+          "transform": {
+            "x": 0.0433,
+            "y": 92.9516,
+            "skX": -179.6877,
+            "skY": -179.6877
+          }
+        },
+        {
+          "name": "dh_jzjm_021111",
+          "parent": "dh_jzjm_01",
+          "transform": {
+            "x": 0.0433,
+            "y": 92.9516,
+            "skX": -179.6877,
+            "skY": -179.6877
+          }
+        },
+        {
+          "name": "dh_jzjm_022",
+          "parent": "dh_jzjm_01",
+          "transform": {
+            "x": 0.0433,
+            "y": 92.9516,
+            "skX": -179.6877,
+            "skY": -179.6877
+          }
+        },
+        {
+          "name": "dh_jzjm_023",
+          "parent": "dh_jzjm_01",
+          "transform": {
+            "x": 0.0433,
+            "y": 92.9516,
+            "skX": -179.6877,
+            "skY": -179.6877
+          }
+        }
+      ],
+      "slot": [
+        {
+          "name": "dh_jzjm_01",
+          "parent": "dh_jzjm_01"
+        },
+        {
+          "blendMode": "add",
+          "name": "dh_jzjm_02",
+          "parent": "dh_jzjm_02"
+        },
+        {
+          "name": "dh_jzjm_t_01",
+          "parent": "root"
+        },
+        {
+          "blendMode": "add",
+          "name": "dh_jzjm_021",
+          "parent": "dh_jzjm_021"
+        },
+        {
+          "blendMode": "add",
+          "name": "dh_jzjm_0211",
+          "parent": "dh_jzjm_0211"
+        },
+        {
+          "blendMode": "add",
+          "name": "dh_jzjm_02111",
+          "parent": "dh_jzjm_02111"
+        },
+        {
+          "blendMode": "add",
+          "name": "dh_jzjm_021111",
+          "parent": "dh_jzjm_021111"
+        },
+        {
+          "blendMode": "add",
+          "name": "dh_jzjm_022",
+          "parent": "dh_jzjm_022"
+        },
+        {
+          "blendMode": "add",
+          "name": "dh_jzjm_023",
+          "parent": "dh_jzjm_023"
+        }
+      ],
+      "skin": [
+        {
+          "slot": [
+            {
+              "name": "dh_jzjm_021",
+              "display": [
+                {
+                  "name": "dh_jzjm/dh_jzjm_02",
+                  "transform": {
+                    "x": -0.2,
+                    "y": 0.75,
+                    "skX": 90,
+                    "skY": 90
+                  }
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_0211",
+              "display": [
+                {
+                  "name": "dh_jzjm/dh_jzjm_02",
+                  "transform": {
+                    "x": -0.2,
+                    "y": 0.75,
+                    "skX": 90,
+                    "skY": 90
+                  }
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_02111",
+              "display": [
+                {
+                  "name": "dh_jzjm/dh_jzjm_02",
+                  "transform": {
+                    "x": -0.2,
+                    "y": 0.75,
+                    "skX": 90,
+                    "skY": 90
+                  }
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_021111",
+              "display": [
+                {
+                  "name": "dh_jzjm/dh_jzjm_02",
+                  "transform": {
+                    "x": -0.2,
+                    "y": 0.75,
+                    "skX": 90,
+                    "skY": 90
+                  }
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_022",
+              "display": [
+                {
+                  "name": "dh_jzjm/dh_jzjm_02",
+                  "transform": {
+                    "x": -0.2,
+                    "y": 0.75,
+                    "skX": 90,
+                    "skY": 90
+                  }
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_023",
+              "display": [
+                {
+                  "name": "dh_jzjm/dh_jzjm_02",
+                  "transform": {
+                    "x": -0.2,
+                    "y": 0.75,
+                    "skX": 90,
+                    "skY": 90
+                  }
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_01",
+              "display": [
+                {
+                  "name": "dh_jzjm/dh_jzjm_01",
+                  "transform": {
+                    "skX": -90,
+                    "skY": -90
+                  }
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_02",
+              "display": [
+                {
+                  "name": "dh_jzjm/dh_jzjm_02",
+                  "transform": {
+                    "x": -0.2,
+                    "y": 0.75,
+                    "skX": 90,
+                    "skY": 90
+                  }
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_t_01",
+              "display": [
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_01",
+                  "transform": {
+                    "x": 0.5,
+                    "y": 0.5
+                  }
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_02"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_03"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_04"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_05"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_06"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_07"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_08"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_09"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_10"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_11"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_12"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_13"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_14"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_15"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_16"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_17"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_18"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_19"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_20"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_21"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_22"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_23"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_24"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_25"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_26"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_27"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_28"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_29"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_30"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_31"
+                },
+                {
+                  "name": "dh_jzjm/dh_jzjm_t_32"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "animation": [
+        {
+          "duration": 64,
+          "playTimes": 0,
+          "name": "dh_jzjm",
+          "bone": [
+            {
+              "name": "dh_jzjm_01",
+              "rotateFrame": [
+                {
+                  "duration": 32,
+                  "tweenEasing": 0
+                },
+                {
+                  "duration": 32,
+                  "tweenEasing": 0,
+                  "rotate": 180
+                },
+                {
+                  "duration": 0
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_02",
+              "translateFrame": [
+                {
+                  "duration": 4
+                },
+                {
+                  "duration": 12,
+                  "tweenEasing": 0
+                },
+                {
+                  "duration": 15,
+                  "tweenEasing": 0,
+                  "x": 45.28,
+                  "y": -20.55
+                },
+                {
+                  "duration": 33,
+                  "x": 90.58,
+                  "y": -41.89
+                }
+              ],
+              "scaleFrame": [
+                {},
+                {
+                  "duration": 30,
+                  "tweenEasing": 0,
+                  "x": 0.8,
+                  "y": 0.8
+                },
+                {
+                  "duration": 33,
+                  "x": 0.25,
+                  "y": 0.25
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_021",
+              "translateFrame": [
+                {
+                  "duration": 12
+                },
+                {
+                  "duration": 12,
+                  "tweenEasing": 0
+                },
+                {
+                  "duration": 15,
+                  "tweenEasing": 0,
+                  "x": 47.73,
+                  "y": -7.41
+                },
+                {
+                  "duration": 25,
+                  "x": 75.36,
+                  "y": -52.58
+                }
+              ],
+              "scaleFrame": [
+                {
+                  "duration": 9
+                },
+                {
+                  "duration": 30,
+                  "tweenEasing": 0,
+                  "x": 0.8,
+                  "y": 0.8
+                },
+                {
+                  "duration": 25,
+                  "x": 0.25,
+                  "y": 0.25
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_0211",
+              "translateFrame": [
+                {
+                  "duration": 23
+                },
+                {
+                  "duration": 12,
+                  "tweenEasing": 0
+                },
+                {
+                  "duration": 15,
+                  "tweenEasing": 0,
+                  "x": 32.15,
+                  "y": -11.44
+                },
+                {
+                  "duration": 14,
+                  "x": 76.88,
+                  "y": -34.52
+                }
+              ],
+              "scaleFrame": [
+                {
+                  "duration": 20
+                },
+                {
+                  "duration": 30,
+                  "tweenEasing": 0,
+                  "x": 0.8,
+                  "y": 0.8
+                },
+                {
+                  "duration": 14,
+                  "x": 0.25,
+                  "y": 0.25
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_02111",
+              "translateFrame": [
+                {
+                  "duration": 33
+                },
+                {
+                  "duration": 12,
+                  "tweenEasing": 0
+                },
+                {
+                  "duration": 15,
+                  "tweenEasing": 0,
+                  "x": 44.5,
+                  "y": -4.86
+                },
+                {
+                  "duration": 4,
+                  "x": 69.6,
+                  "y": -39.42
+                }
+              ],
+              "scaleFrame": [
+                {
+                  "duration": 30
+                },
+                {
+                  "duration": 30,
+                  "tweenEasing": 0,
+                  "x": 0.8,
+                  "y": 0.8
+                },
+                {
+                  "duration": 4,
+                  "x": 0.25,
+                  "y": 0.25
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_021111",
+              "translateFrame": [
+                {
+                  "duration": 6,
+                  "tweenEasing": 0,
+                  "x": 68.2,
+                  "y": -36.45
+                },
+                {
+                  "duration": 37,
+                  "tweenEasing": 0,
+                  "x": 84,
+                  "y": -49.29
+                },
+                {
+                  "duration": 12,
+                  "tweenEasing": 0
+                },
+                {
+                  "duration": 9,
+                  "tweenEasing": 0,
+                  "x": 44.5,
+                  "y": -17.2
+                },
+                {
+                  "duration": 0,
+                  "x": 68.2,
+                  "y": -36.45
+                }
+              ],
+              "scaleFrame": [
+                {
+                  "duration": 6,
+                  "tweenEasing": 0,
+                  "x": 0.36,
+                  "y": 0.36
+                },
+                {
+                  "duration": 34,
+                  "tweenEasing": 0,
+                  "x": 0.25,
+                  "y": 0.25
+                },
+                {
+                  "duration": 24,
+                  "tweenEasing": 0,
+                  "x": 0.8,
+                  "y": 0.8
+                },
+                {
+                  "duration": 0,
+                  "x": 0.36,
+                  "y": 0.36
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_022",
+              "translateFrame": [
+                {
+                  "tweenEasing": 0,
+                  "x": 45.24,
+                  "y": -8.3
+                },
+                {
+                  "duration": 15,
+                  "tweenEasing": 0,
+                  "x": 49.35,
+                  "y": -9.05
+                },
+                {
+                  "duration": 37,
+                  "tweenEasing": 0,
+                  "x": 79.47,
+                  "y": -48.47
+                },
+                {
+                  "duration": 11,
+                  "tweenEasing": 0
+                },
+                {
+                  "duration": 0,
+                  "x": 49.35,
+                  "y": -9.05
+                }
+              ],
+              "scaleFrame": [
+                {
+                  "duration": 16,
+                  "tweenEasing": 0,
+                  "x": 0.54,
+                  "y": 0.54
+                },
+                {
+                  "duration": 34,
+                  "tweenEasing": 0,
+                  "x": 0.25,
+                  "y": 0.25
+                },
+                {
+                  "duration": 14,
+                  "tweenEasing": 0,
+                  "x": 0.8,
+                  "y": 0.8
+                },
+                {
+                  "duration": 0,
+                  "x": 0.54,
+                  "y": 0.54
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_023",
+              "scaleFrame": [
+                {
+                  "duration": 16,
+                  "tweenEasing": 0,
+                  "x": 0.6,
+                  "y": 0.6
+                },
+                {
+                  "duration": 16,
+                  "tweenEasing": 0,
+                  "x": 0.55,
+                  "y": 0.55
+                },
+                {
+                  "duration": 16,
+                  "tweenEasing": 0,
+                  "x": 0.6,
+                  "y": 0.6
+                },
+                {
+                  "duration": 16,
+                  "tweenEasing": 0,
+                  "x": 0.55,
+                  "y": 0.55
+                },
+                {
+                  "duration": 0,
+                  "x": 0.6,
+                  "y": 0.6
+                }
+              ]
+            }
+          ],
+          "slot": [
+            {
+              "name": "dh_jzjm_02",
+              "displayFrame": [
+                {
+                  "value": -1
+                },
+                {
+                  "duration": 63
+                }
+              ],
+              "colorFrame": [
+                {},
+                {
+                  "duration": 3,
+                  "tweenEasing": 0,
+                  "value": {
+                    "aM": 0
+                  }
+                },
+                {
+                  "duration": 27,
+                  "tweenEasing": 0
+                },
+                {
+                  "duration": 33,
+                  "value": {
+                    "aM": 0
+                  }
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_t_01",
+              "displayFrame": [
+                {
+                  "duration": 2
+                },
+                {
+                  "duration": 2,
+                  "value": 1
+                },
+                {
+                  "duration": 2,
+                  "value": 2
+                },
+                {
+                  "duration": 2,
+                  "value": 3
+                },
+                {
+                  "duration": 2,
+                  "value": 4
+                },
+                {
+                  "duration": 2,
+                  "value": 5
+                },
+                {
+                  "duration": 2,
+                  "value": 6
+                },
+                {
+                  "duration": 2,
+                  "value": 7
+                },
+                {
+                  "duration": 2,
+                  "value": 8
+                },
+                {
+                  "duration": 2,
+                  "value": 9
+                },
+                {
+                  "duration": 2,
+                  "value": 10
+                },
+                {
+                  "duration": 2,
+                  "value": 11
+                },
+                {
+                  "duration": 2,
+                  "value": 12
+                },
+                {
+                  "duration": 2,
+                  "value": 13
+                },
+                {
+                  "duration": 2,
+                  "value": 14
+                },
+                {
+                  "duration": 2,
+                  "value": 15
+                },
+                {
+                  "duration": 2,
+                  "value": 16
+                },
+                {
+                  "duration": 2,
+                  "value": 17
+                },
+                {
+                  "duration": 2,
+                  "value": 18
+                },
+                {
+                  "duration": 2,
+                  "value": 19
+                },
+                {
+                  "duration": 2,
+                  "value": 20
+                },
+                {
+                  "duration": 2,
+                  "value": 21
+                },
+                {
+                  "duration": 2,
+                  "value": 22
+                },
+                {
+                  "duration": 2,
+                  "value": 23
+                },
+                {
+                  "duration": 2,
+                  "value": 24
+                },
+                {
+                  "duration": 2,
+                  "value": 25
+                },
+                {
+                  "duration": 2,
+                  "value": 26
+                },
+                {
+                  "duration": 2,
+                  "value": 27
+                },
+                {
+                  "duration": 2,
+                  "value": 28
+                },
+                {
+                  "duration": 2,
+                  "value": 29
+                },
+                {
+                  "duration": 2,
+                  "value": 30
+                },
+                {
+                  "duration": 2,
+                  "value": 31
+                },
+                {
+                  "duration": 0
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_021",
+              "displayFrame": [
+                {
+                  "duration": 9,
+                  "value": -1
+                },
+                {
+                  "duration": 55
+                }
+              ],
+              "colorFrame": [
+                {
+                  "duration": 9
+                },
+                {
+                  "duration": 3,
+                  "tweenEasing": 0,
+                  "value": {
+                    "aM": 0
+                  }
+                },
+                {
+                  "duration": 27,
+                  "tweenEasing": 0
+                },
+                {
+                  "duration": 25,
+                  "value": {
+                    "aM": 0
+                  }
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_0211",
+              "displayFrame": [
+                {
+                  "duration": 20,
+                  "value": -1
+                },
+                {
+                  "duration": 44
+                }
+              ],
+              "colorFrame": [
+                {
+                  "duration": 20
+                },
+                {
+                  "duration": 3,
+                  "tweenEasing": 0,
+                  "value": {
+                    "aM": 0
+                  }
+                },
+                {
+                  "duration": 27,
+                  "tweenEasing": 0
+                },
+                {
+                  "duration": 14,
+                  "value": {
+                    "aM": 0
+                  }
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_02111",
+              "displayFrame": [
+                {
+                  "duration": 30,
+                  "value": -1
+                },
+                {
+                  "duration": 34
+                }
+              ],
+              "colorFrame": [
+                {
+                  "duration": 30
+                },
+                {
+                  "duration": 3,
+                  "tweenEasing": 0,
+                  "value": {
+                    "aM": 0
+                  }
+                },
+                {
+                  "duration": 27,
+                  "tweenEasing": 0
+                },
+                {
+                  "duration": 4,
+                  "value": {
+                    "aM": 0
+                  }
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_021111",
+              "displayFrame": [
+                {
+                  "duration": 6
+                },
+                {
+                  "duration": 34,
+                  "value": -1
+                },
+                {
+                  "duration": 24
+                }
+              ],
+              "colorFrame": [
+                {
+                  "duration": 6,
+                  "tweenEasing": 0,
+                  "value": {
+                    "aM": 22
+                  }
+                },
+                {
+                  "duration": 34,
+                  "tweenEasing": 0,
+                  "value": {
+                    "aM": 0
+                  }
+                },
+                {
+                  "duration": 3,
+                  "tweenEasing": 0,
+                  "value": {
+                    "aM": 0
+                  }
+                },
+                {
+                  "duration": 21,
+                  "tweenEasing": 0
+                },
+                {
+                  "duration": 0,
+                  "value": {
+                    "aM": 22
+                  }
+                }
+              ]
+            },
+            {
+              "name": "dh_jzjm_022",
+              "displayFrame": [
+                {
+                  "duration": 16
+                },
+                {
+                  "duration": 34,
+                  "value": -1
+                },
+                {
+                  "duration": 14
+                }
+              ],
+              "colorFrame": [
+                {
+                  "duration": 16,
+                  "tweenEasing": 0,
+                  "value": {
+                    "aM": 59
+                  }
+                },
+                {
+                  "duration": 34,
+                  "tweenEasing": 0,
+                  "value": {
+                    "aM": 0
+                  }
+                },
+                {
+                  "duration": 3,
+                  "tweenEasing": 0,
+                  "value": {
+                    "aM": 0
+                  }
+                },
+                {
+                  "duration": 11,
+                  "tweenEasing": 0
+                },
+                {
+                  "duration": 0,
+                  "value": {
+                    "aM": 59
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "defaultActions": [
+        {
+          "gotoAndPlay": "dh_jzjm"
+        }
+      ]
+    }
+  ]
+}
